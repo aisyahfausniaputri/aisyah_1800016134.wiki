@@ -8,3 +8,10 @@
 ![image](https://user-images.githubusercontent.com/62318719/78142997-7cb10300-73e2-11ea-92a3-49d58d47bde9.png)
 
 
+
+
+
+
+
+
+7. buat dulu halaman pages home,student, and teacher di git bash - ng generate component pages/home - ng generate component pages/teacher - ng generate component pages/student
