@@ -36,3 +36,7 @@ component pages/teacher - ng generate component pages/student
 
 
 ![image](https://user-images.githubusercontent.com/62318719/78152066-2e096600-73ee-11ea-8395-2545b0011668.png)
+
+
+
+10. buka file app.module.ts tambah seperti ini
