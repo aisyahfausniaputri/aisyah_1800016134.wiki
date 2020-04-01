@@ -64,3 +64,7 @@ component pages/teacher - ng generate component pages/student
 ![image](https://user-images.githubusercontent.com/62318719/78158322-ee467c80-73f5-11ea-9423-d964d6454c08.png)
 
 
+
+
+14. ini pada html teacher
+
