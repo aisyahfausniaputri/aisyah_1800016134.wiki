@@ -83,3 +83,6 @@ component pages/teacher - ng generate component pages/student
 
 ![image](https://user-images.githubusercontent.com/62318719/78159455-7416f780-73f7-11ea-99ac-a17b3a3ea0fe.png)
 
+
+
+17. ini hasilnya pada halaman pages/teacher
