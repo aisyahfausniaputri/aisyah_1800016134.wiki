@@ -47,3 +47,6 @@ component pages/teacher - ng generate component pages/student
 
 
 11. buka file app.component.ts template ganti sesuaikan nama html yang dibuat
+
+![image](https://user-images.githubusercontent.com/62318719/78153740-41b5cc00-73f0-11ea-8ce4-f7c49555c958.png)
+
