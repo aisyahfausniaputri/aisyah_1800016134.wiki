@@ -86,3 +86,4 @@ component pages/teacher - ng generate component pages/student
 
 
 17. ini hasilnya pada halaman pages/teacher
+
