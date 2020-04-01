@@ -24,3 +24,5 @@ component pages/teacher - ng generate component pages/student
 
 
 8. hasil nya file ter install otomatis
+
+![image](https://user-images.githubusercontent.com/62318719/78148391-ab7ea780-73e9-11ea-874e-155425a8dfaa.png)
