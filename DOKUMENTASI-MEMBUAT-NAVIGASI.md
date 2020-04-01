@@ -1,3 +1,8 @@
+NAMA : AISYAH FAUSNIA PUTRI
+NIM : 1800016134
+KELAS PRAKTIKUM : D
+KELAS TEORI :C
+
 1. buka localhost 4200 via cmd : cd tekwebaisyah1800016134 ng server
 2. buka chrome/ mozila : localhost4200
 3. buka folder kita coding menggunakan sublime text
