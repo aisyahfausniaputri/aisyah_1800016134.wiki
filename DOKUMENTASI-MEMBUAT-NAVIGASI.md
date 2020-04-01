@@ -5,3 +5,6 @@
 5. open folder di sublime file app/halaman utama.htmp.html
 6. coding nya begini pada halaman utama.htmp.html
 
+![image](https://user-images.githubusercontent.com/62318719/78142997-7cb10300-73e2-11ea-92a3-49d58d47bde9.png)
+
+
