@@ -55,4 +55,4 @@ component pages/teacher - ng generate component pages/student
 
 12. ini pada html home
 
-
+![image](https://user-images.githubusercontent.com/62318719/78157968-84c66e00-73f5-11ea-826f-a5a246413e6c.png)
