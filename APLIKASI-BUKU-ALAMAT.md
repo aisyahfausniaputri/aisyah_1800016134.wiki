@@ -16,6 +16,14 @@ App.Component.ts
 
 App.Component.HTML
 
+![image](https://user-images.githubusercontent.com/62318719/79010043-e8e3e300-7b15-11ea-9400-4e4bdccf94af.png)
+
+
+
+Api.Servive.ts
+
+
+
 
 
 
