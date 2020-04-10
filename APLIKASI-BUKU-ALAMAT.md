@@ -66,6 +66,11 @@ Localhost/phpmyadmin
 
 status data ctrl+shift+i dan ctrl+r
 
+![image](https://user-images.githubusercontent.com/62318719/79011767-96a4c100-7b19-11ea-89a0-10c44c8f533e.png)
+
+
+
+ http://localhost/rest-api/index.php/api/status
 
 
 
