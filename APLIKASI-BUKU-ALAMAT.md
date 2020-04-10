@@ -40,6 +40,14 @@ Tambah-Alamat.Component.html
 Dialog-konfirmasi.Component.ts
 
 
+![image](https://user-images.githubusercontent.com/62318719/79010556-11b8a800-7b17-11ea-8f6d-9a77661eb431.png)
+
+
+
+Dialog-konfirmasi.Component.html
+
+
+
 
 
 
