@@ -72,6 +72,11 @@ status data ctrl+shift+i dan ctrl+r
 
  http://localhost/rest-api/index.php/api/status
 
+![image](https://user-images.githubusercontent.com/62318719/79011935-031fc000-7b1a-11ea-9773-349259cf8253.png)
+
+
+Penambahan Alamat
+
 
 
 
