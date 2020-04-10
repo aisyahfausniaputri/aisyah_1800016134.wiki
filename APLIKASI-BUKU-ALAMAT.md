@@ -27,6 +27,13 @@ Api.Servive.ts
 
 Tambah-alamat.Component.ts
 
+![image](https://user-images.githubusercontent.com/62318719/79010358-a4a51280-7b16-11ea-9f75-1701d417529b.png)
+
+
+
+Tambah-Alamat.Component.html
+
+
 
 
 
