@@ -33,6 +33,14 @@ Tambah-alamat.Component.ts
 
 Tambah-Alamat.Component.html
 
+![image](https://user-images.githubusercontent.com/62318719/79010451-d74f0b00-7b16-11ea-9105-baed895b8d7c.png)
+
+
+
+Dialog-konfirmasi.Component.ts
+
+
+
 
 
 
