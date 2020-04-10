@@ -91,6 +91,11 @@ Detail Alamat
 
 Delete Alamat
 
+![image](https://user-images.githubusercontent.com/62318719/79012428-1d0dd280-7b1b-11ea-8a51-67475d6a7d46.png)
+
+
+Aplikasi Buku Alamat Setelah Di Delete
+
 
 
 
