@@ -61,6 +61,12 @@ Detail-alamat.Component.html
 
 Localhost/phpmyadmin
 
+![image](https://user-images.githubusercontent.com/62318719/79011431-dfa84580-7b18-11ea-97ff-b66b6236a6b6.png)
+
+
+status data ctrl+shift+i dan ctrl+r
+
+
 
 
 
