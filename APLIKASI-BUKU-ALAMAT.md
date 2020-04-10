@@ -22,6 +22,11 @@ App.Component.HTML
 
 Api.Servive.ts
 
+![image](https://user-images.githubusercontent.com/62318719/79010194-4f690100-7b16-11ea-8c37-3df1525864a8.png)
+
+
+Tambah-alamat.Component.ts
+
 
 
 
