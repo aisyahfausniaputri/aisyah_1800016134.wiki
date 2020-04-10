@@ -80,6 +80,11 @@ Penambahan Alamat
 ![image](https://user-images.githubusercontent.com/62318719/79012061-4417d480-7b1a-11ea-9481-30ab3ceeb896.png)
 
 
+![image](https://user-images.githubusercontent.com/62318719/79012228-abce1f80-7b1a-11ea-9d69-6ad730a0beb0.png)
+
+
+Detail Alamat
+
 
 
 
