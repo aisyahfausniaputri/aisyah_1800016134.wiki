@@ -6,6 +6,12 @@
 6. berikut adalah hasil dari setiap coding
 
 App.Module.TS
+![image](https://user-images.githubusercontent.com/62318719/79009828-4b88af00-7b15-11ea-8c2a-5e4b3d71ad1d.png)
+
+
+App.Component.ts
+
+
 
 
 
