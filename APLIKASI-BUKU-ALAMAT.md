@@ -46,6 +46,12 @@ Dialog-konfirmasi.Component.ts
 
 Dialog-konfirmasi.Component.html
 
+![image](https://user-images.githubusercontent.com/62318719/79010735-69571380-7b17-11ea-9c76-0c3c3db3ff77.png)
+
+
+
+Detail-alamat.Component.ts
+
 
 
 
