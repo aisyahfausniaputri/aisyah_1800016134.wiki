@@ -11,6 +11,12 @@ App.Module.TS
 
 App.Component.ts
 
+![image](https://user-images.githubusercontent.com/62318719/79009962-acb08280-7b15-11ea-872f-21e383dcee38.png)
+
+
+App.Component.HTML
+
+
 
 
 
