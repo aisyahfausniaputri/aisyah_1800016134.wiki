@@ -85,6 +85,12 @@ Penambahan Alamat
 
 Detail Alamat
 
+![image](https://user-images.githubusercontent.com/62318719/79012314-e1730880-7b1a-11ea-9d96-8f47c735db53.png)
+
+
+
+Delete Alamat
+
 
 
 
