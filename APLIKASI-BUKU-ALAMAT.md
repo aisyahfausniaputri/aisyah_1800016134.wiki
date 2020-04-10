@@ -59,6 +59,11 @@ Detail-alamat.Component.html
 ![image](https://user-images.githubusercontent.com/62318719/79010912-c81c8d00-7b17-11ea-9257-94453ed85929.png)
 
 
+Localhost/phpmyadmin
+
+
+
+
 
 
 
